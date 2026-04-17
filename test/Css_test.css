@@ -1,0 +1,67 @@
+body{
+
+    background-color: whitesmoke;
+
+    background: linear-gradient(to bottom, white, black);
+
+    height: 100vh;
+    margin: 0;
+}
+
+h1{
+
+    background-color: brown;
+    display: inline-block;
+    border: brown solid 10px;
+    border-radius: 10px;
+
+
+
+}
+
+#euberschrift{
+
+    text-align: center;
+
+}
+
+#leiste{
+
+    display: flex;
+    flex-direction: column;   /* untereinander */
+    align-items: flex-start;  /* links */
+    background-color: brown;
+    border: brown 10px solid;
+    border-radius: 10px ;
+    margin-left: 50px;
+    width: 140px; 
+ 
+    
+
+}
+
+#leiste a:hover{
+
+
+    background-color: burlywood;
+    
+
+
+}
+
+
+#profil{
+
+    
+
+    background-color: brown;
+    display: inline-block;
+    border: brown 10px solid ;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: calc(50% + 70px);
+    transform: translate(-50%, -50%);
+
+
+}
