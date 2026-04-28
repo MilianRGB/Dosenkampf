@@ -1,9 +1,17 @@
-// 1. Pop-up beim Laden der Seite
-let playerName = prompt("Wie heißt du?");
+// 1. Prüfen, ob Name schon gespeichert ist
+let playerName = localStorage.getItem("playerName");
 
-// 2. Standardname setzen, falls nichts eingegeben wird
+// 2. Falls nicht vorhanden → einmal fragen und speichern
 if (!playerName) {
-    playerName = "Spieler";
+    playerName = prompt("Wie heißt du?");
+
+    // Falls nichts eingegeben wird
+    if (!playerName) {
+        playerName = "Spieler";
+    }
+
+    // Name speichern
+    localStorage.setItem("playerName", playerName);
 }
 
 // 3. Name im speziellen Span aktualisieren
@@ -17,3 +25,9 @@ const playerSpans = document.querySelectorAll(".playerNameDisplay");
 playerSpans.forEach(span => {
     span.textContent = playerName;
 });
+
+document.getElementById("resetBtn").addEventListener("click", function() {
+    localStorage.removeItem("playerName");
+    location.reload();
+});
+
