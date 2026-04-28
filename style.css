@@ -27,7 +27,6 @@ h1{
 
 #leiste{
 
-    display: flex;
     flex-direction: column;   /* untereinander */
     align-items: flex-start;  /* links */
     background-color: brown;
